@@ -1,4 +1,4 @@
-;;; coverage.el --- Code coverage line highlighting
+;;; coverage.el --- Code coverage line highlighting -*-lexical-binding: t-*-
 
 ;; Copyright (C) 2016 Powershop NZ Ltd.
 

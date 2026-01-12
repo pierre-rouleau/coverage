@@ -1,7 +1,8 @@
-;;; Package -- summary
+;;; Package -- summary -*-lexical-binding: t-*-
 ;;; Commentary:
 ;;; Code:
 (require 'ert)
+(require 'cl-lib)
 (require 'ert-expectations)
 (require 'coverage)
 (require 'el-mock)
@@ -15,11 +16,11 @@
 (defvar example-json)
 (setq example-json `((provider-1
 		      (coverage
-		       (/foo/bar\.rb . ,(coerce bar-results 'array)))
+		       (/foo/bar\.rb . ,(cl-coerce bar-results 'array)))
 		      (timestamp . 1234567890))
 		     (provider-2
 		      (coverage
-		       (/baz/qux/quux\.rb . ,(coerce quux-results 'array)))
+		       (/baz/qux/quux\.rb . ,(cl-coerce quux-results 'array)))
 		      (timestamp . 6789012345))))
 
 (expectations
